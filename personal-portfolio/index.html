@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Akanksha Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>Akanksha Gadela</h1>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section id="home" class="home">
+<h2>Hello, I'm Akanksha 👋</h2>
+<p>Web Development Intern passionate about building websites using HTML, CSS and JavaScript.</p>
+<button onclick="scrollProjects()">View My Projects</button>
+</section>
+
+<section id="about">
+<h2>About Me</h2>
+<p>
+I am a Computer Science student interested in web development.
+I completed an internship where I built projects like a modern calculator,
+tribute page, to-do web app and login authentication system.
+</p>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+
+<div class="skill-box">
+<p>HTML</p>
+<p>CSS</p>
+<p>JavaScript</p>
+<p>Responsive Web Design</p>
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2>Projects</h2>
+
+<div class="project">
+
+<h3>Modern Calculator</h3>
+<p>A calculator built using HTML CSS and JavaScript to perform arithmetic operations.</p>
+<button onclick="projectAlert('Modern Calculator')">View Project</button>
+
+</div>
+
+<div class="project">
+
+<h3>Tribute Page</h3>
+<p>A webpage created to honor an inspiring personality using HTML and CSS.</p>
+<button onclick="projectAlert('Tribute Page')">View Project</button>
+
+</div>
+
+<div class="project">
+
+<h3>To-Do Web App</h3>
+<p>A task management web app where users can add and delete tasks.</p>
+<button onclick="projectAlert('To-Do Web App')">View Project</button>
+
+</div>
+
+<div class="project">
+
+<h3>Login Authentication</h3>
+<p>A login page with validation created using HTML CSS and JavaScript.</p>
+<button onclick="projectAlert('Login Page')">View Project</button>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2>Contact Me</h2>
+
+<form id="contactForm">
+
+<input type="text" placeholder="Your Name" required>
+
+<input type="email" placeholder="Your Email" required>
+
+<textarea placeholder="Your Message"></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+<p id="msg"></p>
+
+</section>
+
+<footer>
+<p>© 2026 Akanksha Gadela Portfolio</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
